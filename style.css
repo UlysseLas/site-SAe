@@ -1,0 +1,96 @@
+/* Feuille de style commune à toutes les pages */
+
+/* --- Couleurs du site --- */
+:root {
+  --vert: #1f6b4a;
+  --vert-clair: #e8f3ed;
+  --jaune: #f2b632;
+  --texte: #24312b;
+  --gris: #59655f;
+  --ligne: #d5ded9;
+}
+
+/* --- Base --- */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Verdana, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--texte);
+  background: #ffffff;
+}
+
+a { color: var(--vert); }
+
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px 20px 48px;
+}
+
+h1 { font-size: 30px; line-height: 1.25; margin: 8px 0 12px; }
+h2 { font-size: 22px; margin: 40px 0 10px; color: var(--vert); }
+h3 { font-size: 17px; margin: 0 0 8px; }
+
+/* --- En-tête et menu --- */
+header { background: var(--vert); color: #ffffff; }
+
+.entete {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 16px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 32px;
+  align-items: center;
+}
+
+.logo { font-weight: bold; font-size: 18px; color: #ffffff; text-decoration: none; }
+
+nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 18px; }
+nav a { color: #ffffff; text-decoration: none; padding: 6px 0; display: inline-block; }
+nav a:hover, nav a.actif { border-bottom: 3px solid var(--jaune); }
+
+/* --- Blocs --- */
+.intro { font-size: 18px; color: var(--gris); }
+
+.grille { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.carte { border: 1px solid var(--ligne); border-radius: 6px; padding: 16px 18px; }
+.carte p:last-child, .carte ul:last-child { margin-bottom: 0; }
+.carte ul { padding-left: 20px; }
+
+.encadre { background: var(--vert-clair); border-radius: 6px; padding: 14px 18px; margin: 20px 0; }
+.attention { background: #fdf3d9; }
+
+.source { font-size: 13px; color: var(--gris); }
+
+/* --- Tableaux --- */
+.tableau { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 15px; }
+th, td { border: 1px solid var(--ligne); padding: 8px 10px; text-align: left; vertical-align: top; }
+th { background: var(--vert-clair); }
+
+/* --- Petit graphique en barres (page d'accueil) --- */
+.barre { display: flex; align-items: center; gap: 10px; margin: 8px 0; }
+.barre .nom { width: 190px; font-size: 15px; }
+.barre .zone { flex: 1; }
+.barre .trait { background: var(--vert); height: 26px; border-radius: 3px; }
+.barre .valeur { width: 90px; font-weight: bold; }
+
+/* --- Calculateur (page pistes économiques) --- */
+form label { display: block; margin-top: 10px; }
+form input { font: inherit; padding: 6px 8px; width: 160px; border: 1px solid var(--gris); border-radius: 4px; }
+#resultat { font-weight: bold; margin: 16px 0 0; }
+
+/* --- Pied de page --- */
+footer { border-top: 1px solid var(--ligne); color: var(--gris); font-size: 14px; text-align: center; padding: 16px 20px; }
+
+/* --- Téléphone --- */
+@media (max-width: 650px) {
+  .grille { grid-template-columns: 1fr; }
+  h1 { font-size: 25px; }
+  table { min-width: 560px; } /* le tableau défile sur le côté */
+  .barre .nom { width: 110px; font-size: 13px; }
+}

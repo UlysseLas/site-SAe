@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Accueil - Énergie Sud Entreprises</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- En-tête : le même sur toutes les pages -->
+  <header>
+    <div class="entete">
+      <a class="logo" href="index.html">Énergie Sud Entreprises</a>
+      <nav>
+        <ul>
+          <li><a href="index.html" class="actif">Accueil</a></li>
+          <li><a href="secteurs.html">Par secteur</a></li>
+          <li><a href="economie.html">Pistes économiques</a></li>
+          <li><a href="juridique.html">Pistes juridiques</a></li>
+          <li><a href="aides.html">Aides publiques</a></li>
+          <li><a href="sources.html">Sources</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>Réduire la facture d'énergie des entreprises de la région</h1>
+    <p class="intro">Le prix de l'énergie menace la rentabilité des entreprises de Provence-Alpes-Côte d'Azur. Ce site présente nos propositions au conseil régional, secteur par secteur.</p>
+
+    <h2>Pourquoi agir maintenant ?</h2>
+    <p>Au premier semestre 2026, les entreprises françaises ont payé leur électricité 150 € par MWh en moyenne, soit 6,5 % de plus qu'au semestre précédent. Le gaz a augmenté de 4,6 %. Sur un an, l'électricité reste pourtant en baisse de 4,2 % : le vrai problème est que les prix bougent beaucoup et sont difficiles à prévoir.</p>
+    <p>Les petites entreprises paient aussi beaucoup plus cher que les grandes :</p>
+
+    <!-- Graphique : la largeur de chaque barre est proportionnelle au prix (205 = 100 %) -->
+    <div class="barre"><span class="nom">Petite entreprise</span><div class="zone"><div class="trait" style="width: 100%"></div></div><span class="valeur">204,90 €</span></div>
+    <div class="barre"><span class="nom">Moyenne nationale</span><div class="zone"><div class="trait" style="width: 73%"></div></div><span class="valeur">150 €</span></div>
+    <div class="barre"><span class="nom">Très gros site</span><div class="zone"><div class="trait" style="width: 35%"></div></div><span class="valeur">72,20 €</span></div>
+    <p class="source">Prix du MWh d'électricité hors TVA, 1er semestre 2026. Petite entreprise : 20 à 500 MWh par an. Très gros site : plus de 150 000 MWh par an. Source : SDES, cité par L'EnerGeek [1].</p>
+
+    <p>La région est particulièrement concernée : en 2019, ses industries représentaient 16 % de l'énergie consommée par l'industrie française, au deuxième rang derrière les Hauts-de-France [2].</p>
+
+    <h2>Nos cinq propositions</h2>
+    <ol>
+      <li><strong>Commencer par un diagnostic.</strong> Une entreprise ne peut pas réduire ce qu'elle ne mesure pas. Des aides en paient une partie.</li>
+      <li><strong>Viser d'abord le plus gros poste de chaque secteur</strong> : le chauffage et la climatisation pour un hôtel, les moteurs pour une usine, le froid pour un magasin, les serveurs et leur refroidissement pour un centre de données. <a href="secteurs.html">Voir par secteur</a></li>
+      <li><strong>Acheter et produire l'énergie à plusieurs</strong>, par exemple entre entreprises d'une même zone d'activité. <a href="economie.html">Voir les pistes économiques</a></li>
+      <li><strong>Créer des filiales communes</strong> pour partager le coût des gros investissements comme le solaire. <a href="juridique.html">Voir les pistes juridiques</a></li>
+      <li><strong>Mieux faire connaître les aides</strong>, car elles sont nombreuses et changent souvent. <a href="aides.html">Voir les aides</a></li>
+    </ol>
+  </main>
+
+  <footer>
+    SAÉ 1.06 - BUT Informatique, IUT Nice Côte d'Azur - 2026-2027
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pistes économiques - Énergie Sud Entreprises</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- En-tête : le même sur toutes les pages -->
+  <header>
+    <div class="entete">
+      <a class="logo" href="index.html">Énergie Sud Entreprises</a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="secteurs.html">Par secteur</a></li>
+          <li><a href="economie.html" class="actif">Pistes économiques</a></li>
+          <li><a href="juridique.html">Pistes juridiques</a></li>
+          <li><a href="aides.html">Aides publiques</a></li>
+          <li><a href="sources.html">Sources</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>Les pistes économiques</h1>
+    <p class="intro">Consommer moins, consommer au bon moment, ou payer son énergie moins cher.</p>
+
+    <h2>1. La chaîne logistique</h2>
+    <p>Transporter moins et mieux : regrouper les commandes, remplir les camions, partager un entrepôt avec d'autres entreprises et choisir des fournisseurs plus proches. Pour les livraisons en ville, des véhicules électriques ou des vélos cargos peuvent suffire.</p>
+
+    <h2>2. Les modes de production</h2>
+    <p>Une machine allumée pour rien coûte de l'argent. On peut grouper les séries pour éviter les redémarrages, arrêter complètement les machines la nuit et placer les tâches gourmandes pendant les heures creuses. Attention : travailler la nuit augmente aussi le coût des salaires.</p>
+
+    <h2>3. L'isolation</h2>
+    <p>Elle réduit le chauffage en hiver, mais aussi la climatisation en été, ce qui compte beaucoup dans notre région. C'est cher au départ, donc il vaut mieux la faire en même temps que d'autres travaux, en commençant par le toit.</p>
+
+    <h2>4. Délocaliser ou relocaliser ?</h2>
+    <div class="tableau">
+      <table>
+        <tr><th></th><th>Avantages</th><th>Inconvénients</th></tr>
+        <tr><td><strong>Délocaliser</strong></td><td>Énergie parfois moins chère, coûts de production plus bas</td><td>Transport plus long, emplois perdus dans la région, pollution déplacée et pas supprimée</td></tr>
+        <tr><td><strong>Relocaliser</strong></td><td>Moins de transport, emplois locaux, électricité française peu carbonée</td><td>Coûts de production plus élevés, investissement de départ</td></tr>
+      </table>
+    </div>
+    <p><strong>Notre avis :</strong> on ne conseille pas de délocaliser seulement pour l'énergie. L'économie peut disparaître si les prix changent dans l'autre pays, alors que la région perd des emplois pour de bon.</p>
+
+    <h2>5. Les sources d'énergie</h2>
+    <ul>
+      <li><strong>Le solaire en autoconsommation :</strong> l'entreprise utilise l'électricité de son toit ou de son parking. C'est intéressant si elle consomme surtout en journée.</li>
+      <li><strong>La pompe à chaleur :</strong> elle remplace une chaudière au gaz ou au fioul.</li>
+      <li><strong>La récupération de chaleur :</strong> un site industriel peut chauffer ses voisins.</li>
+      <li><strong>L'achat groupé :</strong> plusieurs petites entreprises négocient ensemble leur contrat d'énergie.</li>
+    </ul>
+
+    <h2>Estimer son économie</h2>
+    <p>Exemple de départ : une petite entreprise qui consomme 100 MWh d'électricité par an au prix moyen de sa catégorie [1]. Vous pouvez changer les valeurs.</p>
+    <form class="encadre">
+      <label for="conso">Consommation par an (MWh)</label>
+      <input type="number" id="conso" value="100" min="0">
+      <label for="prix">Prix du MWh (€ hors TVA)</label>
+      <input type="number" id="prix" value="204.90" min="0" step="0.01">
+      <label for="taux">Économie visée (%)</label>
+      <input type="number" id="taux" value="15" min="0" max="100">
+      <p id="resultat"></p>
+    </form>
+    <p class="source">C'est un calcul simple : il ne compte pas le coût des travaux.</p>
+  </main>
+
+  <footer>
+    SAÉ 1.06 - BUT Informatique, IUT Nice Côte d'Azur - 2026-2027
+  </footer>
+
+  <script src="calcul.js"></script>
+
+</body>
+</html>
